@@ -1,0 +1,5 @@
+id,nome,limite_credito,tipo_conta
+1,Ana Silva,5000.00,Gold
+2,Carlos Souza,1200.00,Standard
+3,Beatriz Lima,15000.00,Platinum
+4,João Pedro,800.00,Standard
