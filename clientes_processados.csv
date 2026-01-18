@@ -1,0 +1,5 @@
+id,nome,limite_credito,tipo_conta,mensagem_ia
+1,Ana Silva,5000.0,Gold,"Oi Ana, vimos que você é Gold! Que tal aumentar seu limite de R$ 5000.0 migrando para o Platinum?"
+2,Carlos Souza,1200.0,Standard,"Olá Carlos, use seu cartão com sabedoria para aumentar seu limite atual de R$ 1200.0 e virar Gold!"
+3,Beatriz Lima,15000.0,Platinum,"Olá Beatriz! Como cliente Platinum, você tem investimentos exclusivos disponíveis. Aproveite seu limite de R$ 15000.0."
+4,João Pedro,800.0,Standard,"Olá João, use seu cartão com sabedoria para aumentar seu limite atual de R$ 800.0 e virar Gold!"
